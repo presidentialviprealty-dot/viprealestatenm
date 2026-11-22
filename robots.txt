@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+# The lead intake lives on the PVR dashboard, not on this host. Nothing under
+# /api/ should ever be indexed.
+Disallow: /api/
+
+Sitemap: https://viprealestatenm.com/sitemap.xml
